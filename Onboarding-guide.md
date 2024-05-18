@@ -10,3 +10,8 @@
 - [ ] Website
 - [ ] Ranks & Achievements
 
+## Welcome
+
+Welcome the member and ask what games and more he is interested in.
+
+## Channels & Roles
