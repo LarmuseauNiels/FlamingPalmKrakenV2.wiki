@@ -23,7 +23,7 @@ Welcome the member and ask what games and more they are interested in.
 
 ## Events
 
-- [ ] Explain that we organize weekly or biweekly events.
+- [ ] Explain that we organize weekly events.
 - [ ] Show how to find information about these events in the Discord Events tab or on our website's calendar.
 - [ ] Encourage participation to engage with the community and have fun.
 
@@ -32,6 +32,7 @@ Welcome the member and ask what games and more they are interested in.
 - [ ] Explain that anyone can create a raid using the `/create-raid` command.
 - [ ] Show how to sign up for raids using the `/raid` command.
 - [ ] Inform them about the Kraken bot that helps schedule the raid by messaging participants.
+- [ ] Inform them about the updates channel that show new raids and people signing up.
 
 ## Points
 
